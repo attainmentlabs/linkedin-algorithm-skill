@@ -1,5 +1,7 @@
 # LinkedIn Algorithm Skill for Claude Code
 
+![LinkedIn Algorithm Optimizer](cover.png)
+
 Score and optimize LinkedIn posts using reverse-engineered algorithm signals from LinkedIn's production feed system (2026).
 
 ## What's Included
